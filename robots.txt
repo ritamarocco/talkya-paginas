@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://talkya.avantha.com.br/sitemap.xml
